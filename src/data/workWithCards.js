@@ -1,29 +1,34 @@
-import { Briefcase, Cpu, Lightbulb, Tractor, GraduationCap } from 'lucide-react';
+import { Briefcase, GraduationCap, Building2, Home, Sprout, Tractor } from 'lucide-react';
 
 export const workWithCards = [
   {
-    label: 'Corporate Professionals',
-    description: 'Looking for farming as a side business or long-term opportunity.',
+    label: 'Working Professionals',
+    description: 'Moonlight with agriculture without leaving your 9-5.',
     icon: Briefcase,
   },
   {
-    label: 'Engineers & IT Professionals',
-    description: 'Wanting to enter agriculture without prior farming experience.',
-    icon: Cpu,
+    label: 'Students & Graduates',
+    description: 'Explore agri-careers, entrepreneurship and emerging opportunities.',
+    icon: GraduationCap,
   },
   {
-    label: 'Entrepreneurs',
-    description: 'Exploring agribusiness opportunities and innovative farming ideas.',
-    icon: Lightbulb,
+    label: 'Business Owners',
+    description: 'Diversify into agribusiness, agri-investments and new markets.',
+    icon: Building2,
+  },
+  {
+    label: 'Homemakers',
+    description: 'Start home-based or small-scale agricultural ventures.',
+    icon: Home,
+  },
+  {
+    label: 'First-Generation Agripreneurs',
+    description: 'Get the guidance to choose, plan and start your first agri venture.',
+    icon: Sprout,
   },
   {
     label: 'Existing Farmers',
-    description: 'Interested in modern and profitable farming methods.',
+    description: 'Adopt modern farming practices and explore high-value crops.',
     icon: Tractor,
-  },
-  {
-    label: 'Students & Youngsters',
-    description: 'Curious about agriculture, agribusiness, and modern farming.',
-    icon: GraduationCap,
   },
 ];

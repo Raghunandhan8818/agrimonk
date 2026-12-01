@@ -1,8 +1,7 @@
-import { Award, Landmark, Newspaper, Users } from 'lucide-react';
+import { GraduationCap, MapPin, Users } from 'lucide-react';
 
 export const trustBadges = [
-  { label: 'ICAR-NAARM Alumnus', icon: Award },
-  { label: 'Awarded by Govt. of India', icon: Landmark },
-  { label: 'Featured in Top Agri Media', icon: Newspaper },
+  { label: 'Experts from Govt. Agri Universities', icon: GraduationCap },
+  { label: 'Presence in 16+ States', icon: MapPin },
   { label: 'Trusted by Farmers Across India', icon: Users },
 ];

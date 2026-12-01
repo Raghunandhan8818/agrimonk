@@ -14,10 +14,8 @@ import { courses } from '../data/courses';
 import { services } from '../data/services';
 import { workWithCards } from '../data/workWithCards';
 import { modernAgricultureCards } from '../data/modernAgricultureCards';
-import { founderCredentials } from '../data/founderCredentials';
 import { trustBadges } from '../data/trustBadges';
 import { testimonials } from '../data/testimonials';
-import { blogPosts } from '../data/blogPosts';
 import { ctaPoints } from '../data/ctaPoints';
 
 const HERO_BADGES = [
@@ -48,9 +46,12 @@ export default function Home() {
               We Make <span className="text-accent">Agriculture Cool.</span>
             </h1>
             <p className="text-lg text-gray-600 leading-relaxed mb-8">
-              Modern agriculture consulting for corporate professionals,
-              entrepreneurs, engineers, and anyone who wants to enter farming
-              and build profitable agricultural ventures.
+              You don't have to be a farmer, own acres of land or quit your
+              current profession to explore agriculture. What if you could
+              turn your passion into something of your own? A side business,
+              a weekend venture, a new source of income or even a full-time
+              agribusiness. Agri Monk helps you discover the possibilities
+              and find where to begin.
             </p>
             <div className="flex flex-wrap gap-4 mb-6">
               <Button as="a" href="#" variant="primary">
@@ -62,9 +63,10 @@ export default function Home() {
             </div>
             <p className="flex items-start gap-2 text-sm text-gray-600 max-w-md">
               <CheckCircle2 className="text-accent shrink-0 mt-0.5" size={18} />
-              Helping people explore modern farming, agribusiness, hydroponics,
-              mushroom farming, protected cultivation, and profitable
-              agriculture opportunities.
+              If you're someone who has always loved agriculture but never
+              knew where to begin, you're at the right place! Our experts
+              will help you explore opportunities, understand your options
+              and find the right path to turn your passion into reality.
             </p>
           </div>
 
@@ -98,7 +100,7 @@ export default function Home() {
                   />
                 ))}
               </div>
-              <p className="text-sm font-semibold">132K+ Community Across India</p>
+              <p className="text-sm font-semibold">170K+ Community Across India</p>
             </div>
           </div>
         </section>
@@ -109,30 +111,30 @@ export default function Home() {
         >
           <div>
             <h2 className="text-3xl font-bold text-primary mb-1">
-              <CountUp end={132} suffix="K+" />
+              <CountUp end={170} suffix="K+" />
             </h2>
             <p className="text-gray-500">Followers</p>
           </div>
           <div>
             <h2 className="text-3xl font-bold text-primary mb-1">
-              <CountUp end={2} suffix=".2M+" />
+              <CountUp end={6} suffix="M+" />
             </h2>
-            <p className="text-gray-500">Monthly Views</p>
+            <p className="text-gray-500">Monthly Reach</p>
           </div>
           <div>
-            <h2 className="text-3xl font-bold text-primary mb-1">Modern</h2>
+            <h2 className="text-3xl font-bold text-primary mb-1">Simplified</h2>
             <p className="text-gray-500">
-              Hydroponics &middot; Mushroom Farming &middot; Agribusiness
+              Cool consultants. Simple explanations. Practical guidance
             </p>
           </div>
           <div>
-            <h2 className="text-3xl font-bold text-primary mb-1">New Age</h2>
-            <p className="text-gray-500">For professionals, entrepreneurs &amp; beginners</p>
+            <h2 className="text-3xl font-bold text-primary mb-1">For Everyone</h2>
+            <p className="text-gray-500">9-5 jobs, Businessmen, Housewives &amp; Students</p>
           </div>
         </RevealSection>
 
         <RevealSection id="about" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-28">
-          <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk</p>
+          <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk India</p>
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">
             Agriculture is Changing. <span className="text-accent">So Are We.</span>
           </h2>
@@ -140,18 +142,19 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12">
             <div className="space-y-5 text-gray-600 leading-relaxed">
               <p>
-                Agri Monk India is a new-age agriculture consulting company
-                helping people enter modern agriculture in a smart, profitable,
-                and practical way.
+                Agri Monk India is an agriculture consulting and learning
+                company that helps people discover agricultural
+                opportunities, understand the possibilities and take their
+                first steps towards building an agricultural venture.
               </p>
               <p className="font-medium text-gray-700">We help:</p>
               <ul className="grid grid-cols-2 gap-1 list-disc list-inside">
-                <li>Corporate professionals</li>
-                <li>Engineers</li>
-                <li>Business owners</li>
-                <li>First-generation farmers</li>
-                <li>Young entrepreneurs</li>
-                <li>Agriculture enthusiasts</li>
+                <li>Working Professionals</li>
+                <li>Students &amp; Graduates</li>
+                <li>Business Owners</li>
+                <li>Homemakers</li>
+                <li>First-Generation Agripreneurs</li>
+                <li>Existing Farmers</li>
               </ul>
               <p>
                 Whether you want to start farming, invest in agriculture, build
@@ -179,8 +182,8 @@ export default function Home() {
         </RevealSection>
 
         <RevealSection className="max-w-6xl mx-auto px-6 py-20">
-          <p className="text-accent font-semibold uppercase tracking-wide mb-2">Why Agri Monk</p>
-          <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Why People Choose Agri Monk</h2>
+          <p className="text-accent font-semibold uppercase tracking-wide mb-2">Why Agri Monk India</p>
+          <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Why People Choose Agri Monk India</h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {whyChooseCards.map(({ title, description, icon: Icon }) => (
@@ -205,7 +208,7 @@ export default function Home() {
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Our Popular Courses</h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
-            {courses.map(({ title, description, image, icon: Icon }) => (
+            {courses.slice(0, 5).map(({ title, description, image, icon: Icon }) => (
               <div
                 key={title}
                 className="relative bg-white rounded-2xl shadow transition-transform hover:-translate-y-2"
@@ -265,7 +268,7 @@ export default function Home() {
               Empowering People From Different Backgrounds
             </h2>
 
-            <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
               {workWithCards.map(({ label, description, icon: Icon }) => (
                 <div
                   key={label}
@@ -282,9 +285,9 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
-          <p className="text-accent font-semibold uppercase tracking-wide mb-2">Modern Agriculture</p>
-          <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Explore Modern Agriculture</h2>
+        <RevealSection id="blog" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-20">
+          <p className="text-accent font-semibold uppercase tracking-wide mb-2">Cool Agriculture</p>
+          <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Explore the Other Side of Agriculture</h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {modernAgricultureCards.map(({ title, description, image }) => (
@@ -298,7 +301,10 @@ export default function Home() {
                   <p className="absolute bottom-0 inset-x-0 p-4 text-white font-bold">{title}</p>
                 </div>
                 <div className="p-4">
-                  <p className="text-gray-600 text-sm">{description}</p>
+                  <p className="text-gray-600 text-sm mb-3">{description}</p>
+                  <Button as="a" href="#" variant="text">
+                    Read More &rarr;
+                  </Button>
                 </div>
               </div>
             ))}
@@ -306,7 +312,7 @@ export default function Home() {
         </RevealSection>
 
         <RevealSection className="max-w-6xl mx-auto px-6 py-20">
-          <div className="grid lg:grid-cols-3 gap-10 items-start">
+          <div className="grid lg:grid-cols-2 gap-10 items-start">
             <img
               src="/assets/images/founder.jpg"
               alt="Monish Gowda, founder of Agri Monk India"
@@ -317,48 +323,36 @@ export default function Home() {
               <p className="text-accent font-semibold uppercase tracking-wide mb-2">Founder</p>
               <h2 className="text-3xl font-extrabold mb-2">Meet Monish Gowda</h2>
               <p className="text-gray-500 font-medium mb-6">
-                Agripreneur | Agriculture Consultant | Business Strategist
+                B.Sc. Agriculture | MBA &ndash; Agribusiness Management (Gold Medal)
               </p>
 
               <div className="space-y-4 text-gray-600 leading-relaxed mb-6">
                 <p>
-                  Monish Gowda founded Agri Monk India with a vision to
-                  modernize the image of agriculture and help more people
-                  confidently enter farming and agribusiness.
-                </p>
-                <p>
-                  With a background in agribusiness management from
-                  ICAR-NAARM and industry experience with DCM Shriram Ltd and
-                  ITC Limited, he combines agriculture, business strategy, and
-                  modern thinking to help people discover opportunities in
-                  farming.
+                  Monish Gowda is a graduate in Agribusiness Management from
+                  ICAR-NAARM. Having spent five years working on projects
+                  across rural India, he developed a deeper understanding of
+                  the untapped potential of agriculture and the opportunities
+                  within the sector. A recipient of the RMAI Flame Student
+                  Award, he founded Agri Monk India with a simple vision: to
+                  change the way people see agriculture. He believes
+                  agriculture is not just traditional farming and limited to
+                  farmers; it's cool, exciting and a world full of
+                  opportunities. Through Agri Monk India, he wants to make
+                  agriculture cool again, accessible and relevant to the next
+                  generation.
                 </p>
               </div>
 
               <p className="italic font-semibold text-primary">
-                &ldquo;Make agriculture exciting, practical, and profitable for
-                the next generation.&rdquo;
+                &ldquo;Agriculture will be the real flex in the near future,
+                mark my words.&rdquo;
               </p>
-            </div>
-
-            <div className="space-y-3">
-              {founderCredentials.map(({ label, icon: Icon }) => (
-                <div
-                  key={label}
-                  className="flex items-center gap-3 bg-white rounded-xl shadow p-4 text-sm font-medium"
-                >
-                  <span className="w-9 h-9 rounded-full bg-primary/10 text-primary flex items-center justify-center shrink-0">
-                    <Icon size={18} />
-                  </span>
-                  {label}
-                </div>
-              ))}
             </div>
           </div>
         </RevealSection>
 
         <RevealSection className="bg-founder-bg py-10">
-          <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center text-white">
+          <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
             {trustBadges.map(({ label, icon: Icon }) => (
               <div key={label} className="flex flex-col items-center gap-2">
                 <Icon size={22} className="text-accent" />
@@ -391,32 +385,9 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection id="blog" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-20">
-          <h2 className="text-3xl font-extrabold mb-10">Agri Insights &amp; Knowledge</h2>
-          <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
-            {blogPosts.map((post) => (
-              <div
-                key={post.title}
-                className="bg-white rounded-2xl shadow overflow-hidden transition-transform hover:-translate-y-2"
-              >
-                <img src={post.image} alt={post.title} className="w-full h-32 object-cover" />
-                <div className="p-5">
-                  <p className="text-accent text-xs font-semibold mb-1">
-                    {post.category} &middot; {post.date}
-                  </p>
-                  <h3 className="font-bold mb-3">{post.title}</h3>
-                  <Button as="a" href="#" variant="text">
-                    Read More &rarr;
-                  </Button>
-                </div>
-              </div>
-            ))}
-          </div>
-        </RevealSection>
-
         <RevealSection className="bg-primary text-white py-16">
           <div className="max-w-3xl mx-auto px-6 text-center">
-            <h2 className="text-2xl lg:text-3xl font-extrabold mb-3">Stay Updated with Agri Monk</h2>
+            <h2 className="text-2xl lg:text-3xl font-extrabold mb-3">Stay Updated with Agri Monk India</h2>
             <p className="text-white/80 mb-6">
               Join our community and get the latest farming tips, courses,
               offers and agri news.
@@ -440,12 +411,12 @@ export default function Home() {
         <RevealSection id="contact" className="scroll-mt-24 sm:scroll-mt-32 bg-founder-bg text-white py-24 text-center">
           <div className="max-w-3xl mx-auto px-6">
             <h2 className="text-3xl lg:text-5xl font-extrabold mb-6">
-              Ready to Explore <span className="text-accent">Modern Agriculture?</span>
+              Ready to Explore <span className="text-accent">Cool Agriculture?</span>
             </h2>
             <p className="text-gray-300 leading-relaxed mb-10">
-              Whether you want to start farming, learn modern agriculture, or
-              explore agribusiness opportunities — Agri Monk is here to guide
-              you.
+              Whether you just want to start farming, learn modern
+              agriculture, or explore agribusiness opportunities — Agri Monk
+              India is here to guide you.
             </p>
 
             <div className="grid grid-cols-2 sm:grid-cols-4 gap-6 mb-10 text-sm">

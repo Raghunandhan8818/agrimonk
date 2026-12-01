@@ -63,8 +63,8 @@ export default function Courses() {
         <RevealSection className="max-w-6xl mx-auto px-6 py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
-              <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk</p>
-              <h2 className="text-3xl font-extrabold mb-6">Why Choose Agri Monk?</h2>
+              <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk India</p>
+              <h2 className="text-3xl font-extrabold mb-6">Why Choose Agri Monk India?</h2>
               <ul className="space-y-3 text-gray-600">
                 {WHY_CHOOSE_POINTS.map((point) => (
                   <li key={point} className="flex gap-2">
@@ -108,7 +108,7 @@ export default function Courses() {
         </RevealSection>
 
         <RevealSection className="bg-founder-bg py-10">
-          <div className="max-w-6xl mx-auto px-6 grid grid-cols-2 lg:grid-cols-4 gap-6 text-center text-white">
+          <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
             {trustBadges.map(({ label, icon: Icon }) => (
               <div key={label} className="flex flex-col items-center gap-2">
                 <Icon size={22} className="text-accent" />
