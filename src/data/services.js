@@ -1,14 +1,14 @@
-import { Users, Wrench, Briefcase, BookOpen, Megaphone, Rocket } from 'lucide-react';
+import { Users, Wrench, Briefcase, MapPin, Megaphone, Rocket } from 'lucide-react';
 
 export const services = [
   {
     title: 'Agriculture Consulting',
-    description: 'Personalized guidance for individuals looking to enter modern agriculture.',
+    description: 'Personalized guidance for individuals looking to enter cool agriculture.',
     icon: Users,
   },
   {
     title: 'Farm Setup Assistance',
-    description: 'Support for hydroponics, mushroom farming, terrace farming and more.',
+    description: 'Plan & design your farm layout.',
     icon: Wrench,
   },
   {
@@ -17,12 +17,12 @@ export const services = [
     icon: Briefcase,
   },
   {
-    title: 'Agriculture Learning',
-    description: 'Simplified learning for beginners and future agripreneurs.',
-    icon: BookOpen,
+    title: 'Plot Visits',
+    description: 'Experts visit the site for offline consultation.',
+    icon: MapPin,
   },
   {
-    title: 'Agri Brand Promotions',
+    title: 'Agri Brand Marketing',
     description: 'Helping agriculture businesses grow digitally and reach the right audience.',
     icon: Megaphone,
   },

@@ -31,4 +31,28 @@ export const courses = [
     image: '/assets/images/course-agribusiness.jpg',
     icon: Sprout,
   },
+  {
+    title: 'Pearl Farming',
+    description: 'Start low-cost pearl cultivation with high profit potential.',
+    image: '/assets/images/course-pearl.jpg',
+    icon: Sprout,
+  },
+  {
+    title: 'Free Range Chicken Farming',
+    description: 'Raise desi chicken for eggs or meat with backyard-scale setups.',
+    image: '/assets/images/course-chicken.jpg',
+    icon: Sprout,
+  },
+  {
+    title: 'Blueberry Farming',
+    description: 'Grow high-value blueberries for premium domestic markets.',
+    image: '/assets/images/course-blueberry.jpg',
+    icon: Sprout,
+  },
+  {
+    title: 'Crab Farming',
+    description: 'Explore profitable crab farming and aquaculture opportunities.',
+    image: '/assets/images/course-crab.jpg',
+    icon: Sprout,
+  },
 ];

@@ -25,7 +25,7 @@ export default function Footer() {
     <footer className="bg-ink text-white py-16">
       <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
         <div>
-          <h3 className="text-xl font-bold mb-1">AGRI MONK</h3>
+          <h3 className="text-xl font-bold mb-1">AGRI MONK INDIA</h3>
           <p className="text-xs text-gray-500 mb-3">Learn &middot; Implement &middot; Earn</p>
           <p className="text-gray-400 mb-4">
             Empowering farmers with knowledge and modern solutions for a better

@@ -82,7 +82,7 @@ test('renders the modern agriculture section heading', () => {
     </MemoryRouter>
   );
   expect(
-    screen.getByRole('heading', { name: /^explore modern agriculture$/i })
+    screen.getByRole('heading', { name: /^explore the other side of agriculture$/i })
   ).toBeInTheDocument();
 });
 
