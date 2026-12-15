@@ -38,8 +38,8 @@ export default function Home() {
     <>
       <Navbar />
 
-      <main className="bg-page-bg pt-24 sm:pt-36">
-        <section className="relative max-w-6xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-start pb-16 sm:pb-20">
+      <main className="bg-page-bg pt-24">
+        <section className="relative max-w-7xl mx-auto px-6 grid lg:grid-cols-2 gap-12 items-start pb-16 sm:pb-20">
           <FloatingLeaves />
           <div>
             <h1 className="text-4xl lg:text-6xl font-extrabold leading-tight mb-6">
@@ -107,7 +107,7 @@ export default function Home() {
 
         <RevealSection
           as="div"
-          className="max-w-6xl mx-auto px-6 relative z-10 -mt-6 sm:-mt-16 bg-white rounded-3xl shadow-xl grid grid-cols-2 lg:grid-cols-4 gap-8 p-10"
+          className="max-w-7xl mx-auto px-6 relative z-10 -mt-6 sm:-mt-16 bg-white rounded-3xl shadow-xl grid grid-cols-2 lg:grid-cols-4 gap-8 p-10"
         >
           <div>
             <h2 className="text-3xl font-bold text-primary mb-1">
@@ -133,7 +133,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection id="about" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-28">
+        <RevealSection id="about" className="scroll-mt-24 max-w-7xl mx-auto px-6 py-28">
           <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk India</p>
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">
             Agriculture is Changing. <span className="text-accent">So Are We.</span>
@@ -181,7 +181,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
           <p className="text-accent font-semibold uppercase tracking-wide mb-2">Why Agri Monk India</p>
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Why People Choose Agri Monk India</h2>
 
@@ -201,7 +201,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
           <p className="text-accent font-semibold uppercase tracking-wide mb-2">
             Learn &middot; Implement &middot; Earn
           </p>
@@ -241,7 +241,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection id="services" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-20">
+        <RevealSection id="services" className="scroll-mt-24 max-w-7xl mx-auto px-6 py-20">
           <p className="text-accent font-semibold uppercase tracking-wide mb-2">What We Do</p>
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Our Services</h2>
 
@@ -262,7 +262,7 @@ export default function Home() {
         </RevealSection>
 
         <RevealSection className="bg-founder-bg text-white py-20">
-          <div className="max-w-6xl mx-auto px-6">
+          <div className="max-w-7xl mx-auto px-6">
             <p className="text-accent font-semibold uppercase tracking-wide mb-2">Who We Work With</p>
             <h2 className="text-3xl lg:text-4xl font-extrabold mb-10">
               Empowering People From Different Backgrounds
@@ -285,7 +285,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection id="blog" className="scroll-mt-24 sm:scroll-mt-32 max-w-6xl mx-auto px-6 py-20">
+        <RevealSection id="blog" className="scroll-mt-24 max-w-7xl mx-auto px-6 py-20">
           <p className="text-accent font-semibold uppercase tracking-wide mb-2">Cool Agriculture</p>
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Explore the Other Side of Agriculture</h2>
 
@@ -311,7 +311,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
           <div className="grid lg:grid-cols-2 gap-10 items-start">
             <img
               src="/assets/images/founder.jpg"
@@ -352,7 +352,7 @@ export default function Home() {
         </RevealSection>
 
         <RevealSection className="bg-founder-bg py-10">
-          <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
+          <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
             {trustBadges.map(({ label, icon: Icon }) => (
               <div key={label} className="flex flex-col items-center gap-2">
                 <Icon size={22} className="text-accent" />
@@ -362,7 +362,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
           <h2 className="text-3xl font-extrabold text-center mb-10">What People Say</h2>
           <div className="grid lg:grid-cols-3 gap-6">
             {testimonials.map(({ quote, name, role, avatar }) => (
@@ -408,7 +408,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection id="contact" className="scroll-mt-24 sm:scroll-mt-32 bg-founder-bg text-white py-24 text-center">
+        <RevealSection id="contact" className="scroll-mt-24 bg-founder-bg text-white py-24 text-center">
           <div className="max-w-3xl mx-auto px-6">
             <h2 className="text-3xl lg:text-5xl font-extrabold mb-6">
               Ready to Explore <span className="text-accent">Cool Agriculture?</span>
