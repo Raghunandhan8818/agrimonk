@@ -23,15 +23,15 @@ export default function Courses() {
     <>
       <Navbar />
 
-      <main className="bg-page-bg pt-24 sm:pt-36">
-        <RevealSection className="max-w-6xl mx-auto px-6 text-center py-12">
+      <main className="bg-page-bg pt-24">
+        <RevealSection className="max-w-7xl mx-auto px-6 text-center py-12">
           <h1 className="text-3xl lg:text-5xl font-extrabold mb-4">Our Popular Courses</h1>
           <p className="text-gray-600 max-w-2xl mx-auto">
             Learn in-demand agricultural skills from basics to advanced level.
           </p>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-8">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-8">
           <div className="grid sm:grid-cols-2 lg:grid-cols-5 gap-6">
             {courses.map(({ title, description, image, icon: Icon }) => (
               <div
@@ -60,7 +60,7 @@ export default function Courses() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-6xl mx-auto px-6 py-20">
+        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
           <div className="grid lg:grid-cols-2 gap-12 items-center">
             <div>
               <p className="text-accent font-semibold uppercase tracking-wide mb-2">About Agri Monk India</p>
@@ -108,7 +108,7 @@ export default function Courses() {
         </RevealSection>
 
         <RevealSection className="bg-founder-bg py-10">
-          <div className="max-w-6xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
+          <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-3 gap-6 text-center text-white">
             {trustBadges.map(({ label, icon: Icon }) => (
               <div key={label} className="flex flex-col items-center gap-2">
                 <Icon size={22} className="text-accent" />

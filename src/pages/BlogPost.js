@@ -53,7 +53,7 @@ export default function BlogPost() {
     <>
       <Navbar />
 
-      <main className="bg-page-bg pt-24 sm:pt-36">
+      <main className="bg-page-bg pt-24">
         <RevealSection className="max-w-3xl mx-auto px-6 py-12">
           <Link
             to="/#blog"
@@ -83,7 +83,7 @@ export default function BlogPost() {
         </RevealSection>
 
         <RevealSection className="bg-founder-bg py-16">
-          <div className="max-w-6xl mx-auto px-6">
+          <div className="max-w-7xl mx-auto px-6">
             <h2 className="text-2xl font-extrabold text-white mb-8">More from Cool Agriculture</h2>
             <div className="grid sm:grid-cols-3 gap-6">
               {otherPosts.map((p) => (

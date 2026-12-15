@@ -8,6 +8,18 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* Soft green accent blobs so wide screens don't read as empty margins
+   either side of the max-w content column. Purely decorative. */
+main.bg-page-bg {
+  background-color: #f8faf7;
+  background-image:
+    radial-gradient(640px circle at 0% 8%, rgba(46, 125, 50, 0.07), transparent 60%),
+    radial-gradient(720px circle at 100% 28%, rgba(29, 92, 47, 0.06), transparent 60%),
+    radial-gradient(560px circle at 2% 75%, rgba(46, 125, 50, 0.06), transparent 60%),
+    radial-gradient(560px circle at 98% 92%, rgba(29, 92, 47, 0.05), transparent 60%);
+  background-repeat: no-repeat;
+}
+
 @keyframes leaf-drift {
   0% {
     opacity: 0;
