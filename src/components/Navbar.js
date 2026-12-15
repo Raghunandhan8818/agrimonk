@@ -45,9 +45,15 @@ export default function Navbar() {
 
       <nav className="bg-white shadow-sm">
         <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-          <Link to="/" className="leading-tight">
-            <span className="block text-2xl font-extrabold text-primary">AGRI MONK INDIA</span>
-            <span className="block text-xs text-gray-500">Learn &middot; Implement &middot; Earn</span>
+          <Link to="/" className="flex items-center gap-3">
+            <img
+              src="/assets/images/logo.png"
+              alt="Agri Monk India"
+              className="h-11 w-11 rounded-xl shadow-sm"
+            />
+            <span className="hidden sm:block text-xs text-gray-500">
+              Learn &middot; Implement &middot; Earn
+            </span>
           </Link>
 
           <div className="hidden lg:flex items-center gap-6">
