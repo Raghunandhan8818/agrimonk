@@ -290,7 +290,7 @@ export default function Home() {
           <h2 className="text-3xl lg:text-5xl font-extrabold mb-10">Explore the Other Side of Agriculture</h2>
 
           <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
-            {modernAgricultureCards.map(({ title, description, image }) => (
+            {modernAgricultureCards.map(({ title, description, image, slug }) => (
               <div
                 key={title}
                 className="bg-white rounded-2xl shadow overflow-hidden transition-transform hover:-translate-y-2"
@@ -302,7 +302,7 @@ export default function Home() {
                 </div>
                 <div className="p-4">
                   <p className="text-gray-600 text-sm mb-3">{description}</p>
-                  <Button as="a" href="#" variant="text">
+                  <Button as="link" to={`/blog/${slug}`} variant="text">
                     Read More &rarr;
                   </Button>
                 </div>
