@@ -1,11 +1,9 @@
-import { useState } from 'react';
 import { CheckCircle2, BookOpenCheck, UserCheck2, LifeBuoy, Star } from 'lucide-react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Button from '../components/Button';
 import RevealSection from '../components/RevealSection';
 import CountUp from '../components/CountUp';
-import ComingSoonModal from '../components/ComingSoonModal';
 import FloatingLeaves from '../components/FloatingLeaves';
 import { useScrollToHash } from '../hooks/useScrollToHash';
 import { aboutCards } from '../data/aboutCards';
@@ -17,6 +15,7 @@ import { modernAgricultureCards } from '../data/modernAgricultureCards';
 import { trustBadges } from '../data/trustBadges';
 import { testimonials } from '../data/testimonials';
 import { ctaPoints } from '../data/ctaPoints';
+import { CONSULTATION_URL, CONTACT_EMAIL } from '../config/contact';
 
 const HERO_BADGES = [
   { label: 'Practical Learning', icon: BookOpenCheck, className: '-left-6 top-10' },
@@ -32,7 +31,6 @@ const COMMUNITY_AVATARS = [
 
 export default function Home() {
   useScrollToHash();
-  const [showComingSoon, setShowComingSoon] = useState(false);
 
   return (
     <>
@@ -54,7 +52,7 @@ export default function Home() {
               and find where to begin.
             </p>
             <div className="flex flex-wrap gap-4 mb-6">
-              <Button as="a" href="#" variant="primary">
+              <Button as="a" href={CONSULTATION_URL} variant="primary">
                 Book Consultation
               </Button>
               <Button as="link" to="/courses" variant="outline">
@@ -222,13 +220,6 @@ export default function Home() {
                 <div className="p-5">
                   <h3 className="font-bold text-lg mb-2">{title}</h3>
                   <p className="text-gray-500 text-sm mb-4">{description}</p>
-                  <Button
-                    as="button"
-                    variant="text"
-                    onClick={() => setShowComingSoon(true)}
-                  >
-                    View Course &rarr;
-                  </Button>
                 </div>
               </div>
             ))}
@@ -311,7 +302,7 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="max-w-7xl mx-auto px-6 py-20">
+        <RevealSection id="founder" className="scroll-mt-24 max-w-7xl mx-auto px-6 py-20">
           <div className="grid lg:grid-cols-2 gap-10 items-start">
             <img
               src="/assets/images/founder.jpg"
@@ -385,29 +376,6 @@ export default function Home() {
           </div>
         </RevealSection>
 
-        <RevealSection className="bg-primary text-white py-16">
-          <div className="max-w-3xl mx-auto px-6 text-center">
-            <h2 className="text-2xl lg:text-3xl font-extrabold mb-3">Stay Updated with Agri Monk India</h2>
-            <p className="text-white/80 mb-6">
-              Join our community and get the latest farming tips, courses,
-              offers and agri news.
-            </p>
-            <form className="flex flex-wrap justify-center gap-3" onSubmit={(e) => e.preventDefault()}>
-              <input
-                type="email"
-                placeholder="Enter your email address"
-                className="px-5 py-3 rounded-xl text-gray-900 w-full sm:w-auto sm:min-w-[300px]"
-              />
-              <button
-                type="submit"
-                className="bg-white text-primary font-semibold px-6 py-3 rounded-xl hover:bg-gray-100 transition-transform hover:-translate-y-0.5"
-              >
-                Subscribe
-              </button>
-            </form>
-          </div>
-        </RevealSection>
-
         <RevealSection id="contact" className="scroll-mt-24 bg-founder-bg text-white py-24 text-center">
           <div className="max-w-3xl mx-auto px-6">
             <h2 className="text-3xl lg:text-5xl font-extrabold mb-6">
@@ -429,16 +397,16 @@ export default function Home() {
             </div>
 
             <div className="flex flex-wrap justify-center gap-4">
-              <Button as="a" href="#" variant="primary">
+              <Button as="a" href={CONSULTATION_URL} variant="primary">
                 Get Consultation
               </Button>
               <Button
                 as="a"
-                href="#"
+                href={`mailto:${CONTACT_EMAIL}`}
                 variant="outline"
                 className="!border-white !text-white hover:!bg-white hover:!text-founder-bg"
               >
-                Contact Us
+                Email Us
               </Button>
             </div>
           </div>
@@ -446,8 +414,6 @@ export default function Home() {
       </main>
 
       <Footer />
-
-      <ComingSoonModal open={showComingSoon} onClose={() => setShowComingSoon(false)} />
     </>
   );
 }

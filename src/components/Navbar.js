@@ -1,6 +1,7 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import InstagramIcon from './icons/InstagramIcon';
+import { INSTAGRAM_URL } from '../config/contact';
 
 const NAV_LINKS = [
   { label: 'Home', to: '/' },
@@ -10,8 +11,6 @@ const NAV_LINKS = [
   { label: 'Services', to: '/#services' },
   { label: 'Contact Us', to: '/#contact' },
 ];
-
-const INSTAGRAM_URL = 'https://instagram.com/agrimonk.in';
 
 export default function Navbar() {
   const [open, setOpen] = useState(false);

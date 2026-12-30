@@ -34,7 +34,12 @@ export default function Button({
   }
 
   return (
-    <a href={href} className={classes} onClick={onClick}>
+    <a
+      href={href}
+      className={classes}
+      onClick={onClick}
+      {...(href.startsWith('http') && { target: '_blank', rel: 'noopener noreferrer' })}
+    >
       {children}
     </a>
   );
