@@ -1,10 +1,8 @@
-import { useState } from 'react';
 import Navbar from '../components/Navbar';
 import Footer from '../components/Footer';
 import Button from '../components/Button';
 import RevealSection from '../components/RevealSection';
 import CountUp from '../components/CountUp';
-import ComingSoonModal from '../components/ComingSoonModal';
 import { courses } from '../data/courses';
 import { trustBadges } from '../data/trustBadges';
 
@@ -17,8 +15,6 @@ const WHY_CHOOSE_POINTS = [
 ];
 
 export default function Courses() {
-  const [showComingSoon, setShowComingSoon] = useState(false);
-
   return (
     <>
       <Navbar />
@@ -47,13 +43,6 @@ export default function Courses() {
                 <div className="p-5">
                   <h3 className="font-bold text-lg mb-2">{title}</h3>
                   <p className="text-gray-500 text-sm mb-4">{description}</p>
-                  <Button
-                    as="button"
-                    variant="text"
-                    onClick={() => setShowComingSoon(true)}
-                  >
-                    View Course &rarr;
-                  </Button>
                 </div>
               </div>
             ))}
@@ -73,7 +62,7 @@ export default function Courses() {
                   </li>
                 ))}
               </ul>
-              <Button as="a" href="#" variant="primary" className="mt-8">
+              <Button as="link" to="/#founder" variant="primary" className="mt-8">
                 Know Our Story
               </Button>
             </div>
@@ -120,8 +109,6 @@ export default function Courses() {
       </main>
 
       <Footer />
-
-      <ComingSoonModal open={showComingSoon} onClose={() => setShowComingSoon(false)} />
     </>
   );
 }

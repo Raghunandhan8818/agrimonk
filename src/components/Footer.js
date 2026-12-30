@@ -1,29 +1,35 @@
 import { Link } from 'react-router-dom';
-import { Share2, PlayCircle, Link2 } from 'lucide-react';
-import Button from './Button';
+import { PlayCircle } from 'lucide-react';
 import InstagramIcon from './icons/InstagramIcon';
 import { footerServices } from '../data/footerServices';
-import { footerSupportLinks } from '../data/footerSupportLinks';
+import {
+  CONSULTATION_URL,
+  CONTACT_EMAIL,
+  INSTAGRAM_URL,
+  YOUTUBE_URL,
+  WHATSAPP_DISPLAY,
+  WHATSAPP_NUMBER,
+  whatsappUrl,
+} from '../config/contact';
+import WhatsAppButton from './WhatsAppButton';
 
 const QUICK_LINKS = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/#about' },
   { label: 'Services', to: '/#services' },
   { label: 'Contact', to: '/#contact' },
-  { label: 'Consultation', to: '/#contact' },
+  { label: 'Consultation', href: CONSULTATION_URL },
 ];
 
 const SOCIAL_LINKS = [
-  { label: 'Instagram', href: 'https://instagram.com/agrimonk.in', icon: InstagramIcon },
-  { label: 'Facebook', href: '#', icon: Share2 },
-  { label: 'YouTube', href: '#', icon: PlayCircle },
-  { label: 'LinkedIn', href: '#', icon: Link2 },
+  { label: 'Instagram', href: INSTAGRAM_URL, icon: InstagramIcon },
+  { label: 'YouTube', href: YOUTUBE_URL, icon: PlayCircle },
 ];
 
 export default function Footer() {
   return (
     <footer className="bg-ink text-white py-16">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">
+      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-10">
         <div>
           <img
             src="/assets/images/logo-mark.png"
@@ -41,6 +47,8 @@ export default function Footer() {
                 key={label}
                 href={href}
                 aria-label={label}
+                target="_blank"
+                rel="noopener noreferrer"
                 className="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-gray-300 hover:text-white hover:bg-white/20"
               >
                 <Icon size={16} />
@@ -54,9 +62,20 @@ export default function Footer() {
           <ul className="space-y-2">
             {QUICK_LINKS.map((link) => (
               <li key={link.label}>
-                <Link to={link.to} className="text-gray-400 hover:text-white">
-                  {link.label}
-                </Link>
+                {link.href ? (
+                  <a
+                    href={link.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-gray-400 hover:text-white"
+                  >
+                    {link.label}
+                  </a>
+                ) : (
+                  <Link to={link.to} className="text-gray-400 hover:text-white">
+                    {link.label}
+                  </Link>
+                )}
               </li>
             ))}
           </ul>
@@ -74,27 +93,41 @@ export default function Footer() {
         </div>
 
         <div>
-          <h4 className="font-semibold mb-4">Support</h4>
-          <ul className="space-y-2">
-            {footerSupportLinks.map((link) => (
-              <li key={link}>
-                <Button as="a" href="#" variant="text" className="!text-gray-400 hover:!text-white">
-                  {link}
-                </Button>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        <div>
           <h4 className="font-semibold mb-4">Contact Us</h4>
-          <p className="text-gray-400">hello@agrimonk.in</p>
-          <p className="text-gray-400">@agrimonk.in</p>
+          <p>
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="text-gray-400 hover:text-white break-all"
+            >
+              {CONTACT_EMAIL}
+            </a>
+          </p>
+          <p>
+            <a
+              href={whatsappUrl(WHATSAPP_NUMBER)}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-white"
+            >
+              {WHATSAPP_DISPLAY}
+            </a>
+          </p>
+          <p>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-gray-400 hover:text-white"
+            >
+              @agrimonk.in
+            </a>
+          </p>
           <p className="text-gray-400">Bengaluru, India</p>
         </div>
       </div>
 
       <p className="text-center text-accent mt-12 font-medium">We make agriculture cool.</p>
+      <WhatsAppButton />
     </footer>
   );
 }
